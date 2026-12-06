@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-05T06:50:39Z",
-  "updated_local": "Sat 05 Dec 2026, 06:50 GMT",
+  "updated_utc": "2026-12-06T06:50:35Z",
+  "updated_local": "Sun 06 Dec 2026, 06:50 GMT",
   "ticketmaster_venue_id": "KovZ9177YEf",
   "warnings": [],
   "events": [
-    {
-      "name": "Aston Villa v Crystal Palace FC (Premier League)",
-      "start_utc": "2026-12-05T15:00:00Z",
-      "date_local": "2026-12-05",
-      "date_pretty": "Sat 05 Dec 2026",
-      "time_local": "15:00",
-      "today": true,
-      "source": "football-data.org"
-    },
     {
       "name": "Aston Villa v Paris Saint-Germain FC (UEFA Champions League)",
       "start_utc": "2026-12-08T20:00:00Z",
@@ -46,6 +37,15 @@
       "date_local": "2027-01-16",
       "date_pretty": "Sat 16 Jan 2027",
       "time_local": "17:30",
+      "today": false,
+      "source": "football-data.org"
+    },
+    {
+      "name": "Aston Villa v Borussia Dortmund (UEFA Champions League)",
+      "start_utc": "2027-01-19T20:00:00Z",
+      "date_local": "2027-01-19",
+      "date_pretty": "Tue 19 Jan 2027",
+      "time_local": "20:00",
       "today": false,
       "source": "football-data.org"
     }
