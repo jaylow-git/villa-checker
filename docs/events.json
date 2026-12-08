@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-07T06:50:34Z",
-  "updated_local": "Mon 07 Dec 2026, 06:50 GMT",
+  "updated_utc": "2026-12-08T06:50:36Z",
+  "updated_local": "Tue 08 Dec 2026, 06:50 GMT",
   "ticketmaster_venue_id": "KovZ9177YEf",
   "warnings": [],
   "events": [
@@ -10,7 +10,7 @@
       "date_local": "2026-12-08",
       "date_pretty": "Tue 08 Dec 2026",
       "time_local": "20:00",
-      "today": false,
+      "today": true,
       "source": "football-data.org"
     },
     {
