@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-26T06:50:46Z",
-  "updated_local": "Sat 26 Dec 2026, 06:50 GMT",
+  "updated_utc": "2026-12-27T06:50:44Z",
+  "updated_local": "Sun 27 Dec 2026, 06:50 GMT",
   "ticketmaster_venue_id": "KovZ9177YEf",
   "warnings": [],
   "events": [
-    {
-      "name": "Aston Villa v Leeds United FC (Premier League)",
-      "start_utc": "2026-12-26T12:30:00Z",
-      "date_local": "2026-12-26",
-      "date_pretty": "Sat 26 Dec 2026",
-      "time_local": "12:30",
-      "today": true,
-      "source": "football-data.org"
-    },
     {
       "name": "Aston Villa v Liverpool FC (Premier League)",
       "start_utc": "2026-12-30T20:15:00Z",
@@ -46,6 +37,15 @@
       "date_local": "2027-01-30",
       "date_pretty": "Sat 30 Jan 2027",
       "time_local": "15:00",
+      "today": false,
+      "source": "football-data.org"
+    },
+    {
+      "name": "Aston Villa v AFC Bournemouth (Premier League)",
+      "start_utc": "2027-02-09T19:30:00Z",
+      "date_local": "2027-02-09",
+      "date_pretty": "Tue 09 Feb 2027",
+      "time_local": "19:30",
       "today": false,
       "source": "football-data.org"
     }
